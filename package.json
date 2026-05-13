@@ -1,0 +1,19 @@
+{
+  "name": "big-data-render-demo",
+  "version": "1.0.0",
+  "description": "前端大数据量渲染 - 6种实现方案演示",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}
